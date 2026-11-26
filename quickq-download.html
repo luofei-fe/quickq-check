@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+
+
+
+<html lang="zh-CN">
+
+
+
+<head>
+
+
+
+  <meta charset="utf-8">
+
+
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+
+
+  <title>QuickQ下载：五个平台安装包怎么选、怎么验、装不上怎么办</title>
+
+
+
+  <meta name="description" content="QuickQ下载完整流程：先确认要哪个平台的客户端，再核对安装包（体积、签名、权限），最后处理装不上、装了打不开、下到山寨包三类问题。附五平台下载对照表。">
+
+
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+
+
+
+
+
+
+
+
+<meta name="msvalidate.01" content="5EC9993EDF385548EF5FE26A67225D00">
+
+
+
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:site_name" content="QuickQ 使用与排障指南">
+
+  <meta property="og:locale" content="zh_CN">
+
+  <meta property="og:title" content="QuickQ 一键连接客户端：自动选路、五平台支持">
+
+  <meta property="og:description" content="QuickQ 怎么用？一键连接、自动选路的网络客户端：五平台安装步骤、连接状态怎么看、连不上先查哪里、设备数怎么算。">
+
+  <meta property="og:url" content="https://quickq-check.com.cn/">
+
+  <meta property="og:image" content="https://quickq-check.com.cn/og-cover.webp">
+
+  <meta name="twitter:card" content="summary">
+
+  <meta name="twitter:title" content="QuickQ 一键连接客户端：自动选路、五平台支持">
+
+  <meta name="twitter:description" content="五平台安装步骤、连接状态判读、连不上先查哪里，一篇说清。">
+
+  <meta name="twitter:image" content="https://quickq-check.com.cn/og-cover.webp">
+
+  
+
+<link rel="canonical" href="https://quickq-check.com.cn/quickq-download.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://quickq-check.com.cn/quickq-download.html#webpage", "url": "https://quickq-check.com.cn/quickq-download.html", "name": "QuickQ下载：五个平台安装包怎么选、怎么验、装不上怎么办", "description": "QuickQ下载完整流程：先确认要哪个平台的客户端，再核对安装包（体积、签名、权限），最后处理装不上、装了打不开、下到山寨包三类问题。附五平台下载对照表。", "inLanguage": "zh-CN", "dateModified": "2026-11-22"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://quickq-check.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "QuickQ下载", "item": "https://quickq-check.com.cn/quickq-download.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "QuickQ下载哪个版本？", "acceptedAnswer": {"@type": "Answer", "text": "按设备选：Windows 用 .exe、Mac 用 .dmg 或 .pkg、iPhone 走 App Store、Android 用 Play 或官网 APK、Ubuntu 用官网桌面客户端。安装包互不通用。"}}, {"@type": "Question", "name": "安装包打不开/文件损坏怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "九成是下载不完整。删掉重新下载；仍损坏则换网络环境再试。不要使用来路不明的绿色版或修复工具。"}}, {"@type": "Question", "name": "怎么判断下到的是不是官方包？", "acceptedAnswer": {"@type": "Answer", "text": "看域名是否为 quickq.io、是否同时提供五个平台入口、下载环节是否要求付款。三项任一不符即按第三方处理。"}}, {"@type": "Question", "name": "下载提示“文件已损坏”是什么原因？", "acceptedAnswer": {"@type": "Answer", "text": "多为下载不完整或传输被中间层截断。删除后重新下载；仍损坏则换网络环境再试，不要用第三方“修复工具”。"}}, {"@type": "Question", "name": "App Store 搜不到 QuickQ 怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "通常是 Apple ID 所在区服与上架区域不一致。换区服账号登录后再搜索；不是下载环节本身的问题。"}}, {"@type": "Question", "name": "什么时候该重下安装包，什么时候该在客户端里更新？", "acceptedAnswer": {"@type": "Answer", "text": "出问题的是安装包（下载中断、文件损坏、装完打不开）就重下；能打开能登录但连不上，先在客户端内检查更新。"}}]}]}</script>
+</head>
+
+
+
+<body>
+
+
+
+<!-- HEADER:START -->
+
+
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+
+
+<header class="site-header"><div class="wrap bar">
+
+
+
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>QuickQ</a>
+
+
+
+  <nav class="nav" aria-label="主导航">
+
+
+
+    <a href="/" aria-current="page">首页</a>
+
+
+
+    <a href="/#flow">工作流</a>
+
+
+
+    <a href="/#modules">功能</a>
+
+
+
+    <a href="/#platforms">下载</a>
+
+
+
+    <a href="/#faq">常见问题</a>
+
+
+
+    <a href="/#news">资讯</a>
+
+
+
+  </nav>
+
+
+
+  <div class="header-actions">
+
+
+
+    <button class="en" type="button" aria-label="切换到英文版">EN</button>
+
+
+
+    <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+
+
+  </div>
+
+
+
+  <details class="menu"><summary aria-label="打开菜单">菜单</summary><div class="menu-panel">
+
+
+
+    <a href="/" aria-current="page">首页</a>
+
+
+
+    <a href="/#flow">工作流</a>
+
+
+
+    <a href="/#modules">功能</a>
+
+
+
+    <a href="/#platforms">下载</a>
+
+
+
+    <a href="/#faq">常见问题</a>
+
+
+
+    <a href="/#news">资讯</a>
+
+
+
+    <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+
+
+  </div></details>
+
+
+
+</div></header>
+
+
+
+<!-- HEADER:END -->
+
+
+
+
+
+
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">DOWNLOAD</p>
+      <h1>QuickQ下载：先想清楚要哪个平台，再动手</h1>
+      <p class="lede">下载这件事出错，八成不是网络问题，而是一开始就选错了包。这篇按「选平台 → 验安装包 → 处理失败」三步走。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>一、先回答一个问题：你要装在什么设备上</h2>
+      <p>QuickQ 有五个平台的客户端，安装包互不通用。选错平台是“下载后打不开”最常见的原因。</p>
+      <div style="overflow-x:auto;margin-top:1rem">
+        <table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6">
+          <caption style="text-align:left;color:#666;font-size:13px;padding-bottom:8px">五平台下载对照（核对时间：2026-11-20）</caption>
+          <thead>
+            <tr style="background:#f6f7f9">
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">你的设备</th>
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">安装包形态</th>
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">从哪下</th>
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">下载后第一件事</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb"><b>Windows 电脑</b></td>
+              <td style="padding:10px;border:1px solid #e5e7eb">.exe</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">官网</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">确认系统是 64 位</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb"><b>Mac</b></td>
+              <td style="padding:10px;border:1px solid #e5e7eb">.dmg / .pkg</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">官网</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">区分 Apple Silicon / Intel</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb"><b>iPhone / iPad</b></td>
+              <td style="padding:10px;border:1px solid #e5e7eb">App Store 应用</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">App Store</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">确认 App Store 账号所在区服</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb"><b>Android 手机</b></td>
+              <td style="padding:10px;border:1px solid #e5e7eb">应用 / APK</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">Google Play 或官网 APK</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">APK 需允许“未知来源”</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb"><b>Ubuntu Linux</b></td>
+              <td style="padding:10px;border:1px solid #e5e7eb">桌面客户端</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">官网</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">先停掉其他代理工具</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:.8rem">安装包体积与版本号会随更新变化，本文不固化这些数字——以官方当前展示为准。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>二、QuickQ下载从哪下：只看域名，不看页面像不像</h2>
+      <p>官方发布入口的域名是 <b>quickq.io</b>。判断标准不是“页面做得好不好看”，而是三件可核实的事：</p>
+      <ol class="timeline">
+        <li><h3>域名拼写完全一致</h3><p>不是 quickq-vpn、quickq-download、quickq-pc 这类加词域名。加词域名是导流站最常见的做法。</p></li>
+        <li><h3>同时提供五个平台入口</h3><p>只放一个「通用安装包」的页面，基本可以判定不是官方。</p></li>
+        <li><h3>不在下载前要求付款或填卡号</h3><p>下载安装包这一步不该产生任何支付行为。</p></li>
+      </ol>
+      <p class="muted">本站是独立第三方站点，<b>不提供安装包</b>，也不做代充。这里只讲怎么把这件事做对。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>三、QuickQ下载之后怎么验：三个五分钟能做完的检查</h2>
+      <div class="matrix">
+        <article class="matrix-item">
+          <h3>① 看体积是否正常</h3>
+          <p>安装包体积和上一版差得离谱（比如突然只有几百 KB，或大到几百 MB），先别装，重新下载一次。</p>
+        </article>
+        <article class="matrix-item">
+          <h3>② 看系统是否放行</h3>
+          <p>Windows 会弹 SmartScreen，macOS 会提示“无法验证开发者”。这是系统策略，不是中毒——但只应对官方来源的包选择放行。</p>
+        </article>
+        <article class="matrix-item">
+          <h3>③ 看权限要得对不对</h3>
+          <p>正常只会要网络相关权限（macOS 网络扩展、iOS VPN 配置、Android VPN 权限）。要通讯录、短信、悬浮窗的，直接删。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>四、QuickQ下载前 60 秒自查清单</h2>
+      <p>下面五项如果都能答上来，后面的问题基本不会发生。答不上来的那一项，就是你该先补的。</p>
+      <ol class="timeline">
+        <li><h3>我要装在哪个系统上</h3><p>Windows、macOS、iOS、Android、Ubuntu Linux 五选一。装错平台是“下载后打不开”的第一大原因。</p></li>
+        <li><h3>我的系统版本够不够</h3><p>Windows 需要 64 位；macOS 要求 12 及以上；iOS 13.0 及以上；Android 7.0 及以上；Linux 用主流 Ubuntu LTS。版本不够时装不上，而且提示语往往含糊。</p></li>
+        <li><h3>我的设备是哪种芯片</h3><p>Apple Silicon（M 系列）与 Intel 的 Mac 安装包不同；Android 的 APK 也分 arm64 与 x86。选错架构会表现为“能装但打不开”。</p></li>
+        <li><h3>我要不要现在就删掉旧的</h3><p>同平台升级不需要先卸载；跨大版本或换设备时，直接装新的、再用同一账号登录即可，配置会重新探测。</p></li>
+        <li><h3>我的网络会不会截断大文件</h3><p>公共 Wi-Fi、公司网络、部分移动网络会限制单文件大小。下载到一半失败，多半是这条。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>五、QuickQ下载失败的提示语怎么读</h2>
+      <p>不同平台给的说法不一样，但指向的原因往往是同一批。按提示语对号入座，比反复重装有效。</p>
+      <div style="overflow-x:auto;margin-top:1rem">
+        <table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6">
+          <caption style="text-align:left;color:#666;font-size:13px;padding-bottom:8px">下载与安装阶段的常见提示（核对时间：2026-11-20）</caption>
+          <thead>
+            <tr style="background:#f6f7f9">
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">提示语</th>
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">真实原因</th>
+              <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">怎么处理</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">文件已损坏 / 无法打开</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">下载不完整，或传输被中间层截断</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">删除后重下；仍损坏就换网络环境</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">无法验证开发者</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">macOS 的系统签名检查</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">仅对官方来源的包选择“仍要打开”</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">Windows 已保护你的电脑</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">SmartScreen 对新发布包的默认拦截</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">核对来源后点“更多信息 → 仍要运行”</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">此应用与你的设备不兼容</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">系统版本过低，或架构不匹配</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">先升系统；或换对应架构的包</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">App Store 搜不到</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">账号所在区服与上架区域不一致</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">换区服账号登录后再搜</td>
+            </tr>
+            <tr>
+              <td style="padding:10px;border:1px solid #e5e7eb">禁止安装未知来源应用</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">Android 对 APK 的默认限制</td>
+              <td style="padding:10px;border:1px solid #e5e7eb">在设置里对本浏览器临时授权</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:.8rem">提示语只是线索，不是结论。同一个提示可能对应两种原因，先用“换一次网络 / 换一个包”排除法，再判断。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>六、手机端和桌面端，下载这件事差在哪</h2>
+      <div class="matrix">
+        <article class="matrix-item">
+          <h3>桌面端：文件在你自己手上</h3>
+          <p>下载得到的是一个安装包。所以在装之前可以直接核对：体积对不对、后缀对不对、数字签名有没有。核对成本最低。</p>
+          <ul><li>可保留安装包以便回退</li><li>可对比前后两次下载的体积</li></ul>
+        </article>
+        <article class="matrix-item">
+          <h3>iOS：获取过程被商店接管</h3>
+          <p>App Store 负责分发，你拿不到安装包，也无法校验体积。所以“下载失败”在 iOS 上通常表现为商店报错或区服找不到，而不是文件损坏。</p>
+          <ul><li>搜不到多半是区服问题</li><li>更新由商店统一推送</li></ul>
+        </article>
+        <article class="matrix-item">
+          <h3>Android：两个来源要分清</h3>
+          <p>Google Play 与官网 APK 是两条路径。功能通常一致，但更新节奏可能不同；APK 路径需要自行处理“未知来源”的授权。</p>
+          <ul><li>APK 要核对来源站点</li><li>Play 版更新更省心</li></ul>
+        </article>
+        <article class="matrix-item">
+          <h3>Linux：依赖系统网络栈</h3>
+          <p>桌面客户端直接作用在系统层面，安装前先停掉其它代理工具，否则会出现“装好了但连不通”的假象，很容易被误判成下载问题。</p>
+          <ul><li>先关其他代理再测</li><li>优先用 LTS 发行版</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>七、什么时候该重下，什么时候该在客户端里更新</h2>
+      <p>这两件事经常被混淆。判断标准只有一条：<b>出问题的是“安装包”还是“运行中的客户端”。</b></p>
+      <ul>
+        <li><b>安装包相关</b>（下载中断、文件损坏、装完打不开）→ 重新下载对应平台的安装包。</li>
+        <li><b>客户端相关</b>（能打开、能登录，但连不上或经常掉线）→ 先在客户端内检查更新；仍然异常时再考虑重装。</li>
+        <li><b>跨大版本</b>→ 直接装新包覆盖，不需要先卸载；卸载反而可能留下网络扩展或虚拟网卡的残留。</li>
+      </ul>
+      <p>如果决定卸载重装，Windows 上建议顺手检查“网络适配器”里有没有残留的虚拟网卡；macOS 上检查“系统设置 → 网络”里是否还留着旧扩展。这两处残留会导致重装后依然连不上，让人误以为安装包有问题。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>八、装不上 / 装上打不开 / 连不上：分开处理</h2>
+      <div class="faq">
+        <details open>
+          <summary>双击安装包没反应，或提示“文件已损坏”</summary>
+          <p>九成是下载不完整。删掉重下；如果重下仍损坏，换一个网络环境再试（部分网络会截断大文件）。不要去找“修复工具”，也不要用来路不明的“绿色版”替代。</p>
+        </details>
+        <details>
+          <summary>装好了，但双击图标没反应</summary>
+          <p>Windows 多半被安全软件静默拦截，去安全软件的隔离区看一眼；macOS 则是没通过“仍要打开”的确认。这一步和网络无关。</p>
+        </details>
+        <details>
+          <summary>能连上但网页打不开</summary>
+          <p>这是连接层之后的问题，不属于下载环节。先看状态行的延迟，再看本机 DNS 或是否有其他工具改过系统代理。</p>
+        </details>
+        <details>
+          <summary>手机提示“此应用与你的设备不兼容”</summary>
+          <p>系统版本低于客户端要求，或装错了架构的包。iPhone 检查 iOS 版本，Android 检查系统版本与 CPU 架构（部分 APK 分 arm64 与 x86）。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>九、三种不该下的“QuickQ下载”</h2>
+      <table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;margin-top:1rem">
+        <thead>
+          <tr style="background:#f6f7f9">
+            <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">类型</th>
+            <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">特征</th>
+            <th scope="col" style="text-align:left;padding:10px;border:1px solid #e5e7eb">风险</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:10px;border:1px solid #e5e7eb">破解版 / 绿色版</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">免登录、免费无限、体积异常小</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">植入后门；账号被判异常</td>
+          </tr>
+          <tr>
+            <td style="padding:10px;border:1px solid #e5e7eb">加词域名导流站</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">quickq-xxx.com 之类，页面像官网</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">下到改包；或付款不到账</td>
+          </tr>
+          <tr>
+            <td style="padding:10px;border:1px solid #e5e7eb">网盘转载包</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">无来源说明、无版本号</td>
+            <td style="padding:10px;border:1px solid #e5e7eb">无法验证是否被改过</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>十、下载完之后</h2>
+      <p>装好只是第一步。首次连接需要系统授权（macOS 网络扩展、iOS VPN 配置、Android VPN 权限），授权被拒绝时客户端不会报错，只会一直停在“连接中”。完整步骤见<a href="install.html">安装与连接</a>；只想确认官方渠道再动手，见<a href="download-pc.html">官网入口与下载指引</a>。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>相关阅读</h2>
+      <div class="matrix">
+        <article class="matrix-item"><h3><a href="download-pc.html">官网入口与下载指引</a></h3><p>如何核对官方渠道 + 五平台参数速查表</p></article>
+        <article class="matrix-item"><h3><a href="install.html">安装与连接</a></h3><p>五步接入流程与连不上的排查顺序</p></article>
+        <article class="matrix-item"><h3><a href="platform-support.html">平台支持</a></h3><p>五端差异、首次授权与最容易卡住的地方</p></article>
+        <article class="matrix-item"><h3><a href="what-is-quickq.html">QuickQ 是什么</a></h3><p>一句话定义 + 和传统 VPN 的四个区别</p></article>
+        <article class="matrix-item"><h3><a href="is-quickq-free.html">QuickQ 收费吗</a></h3><p>免费额度、设备数与要不要付费的判断清单</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+
+
+
+
+<!-- FOOTER:START -->
+
+
+
+<footer class="site-footer"><div class="wrap">
+
+
+
+  <div class="footer-grid">
+
+
+
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true"></span><p class="small">QuickQ 提供一键连接与自动选路的网络连接客户端，覆盖常用桌面与移动平台。</p></div>
+
+
+
+    <div class="footer-cols">
+
+
+
+      <nav class="footer-col" aria-label="产品">
+
+
+
+        <h3>产品</h3><ul>
+
+
+
+          <li><a href="/#flow">工作流</a></li>
+
+
+
+          <li><a href="/#modules">功能模块</a></li>
+
+
+
+          <li><a href="/#platforms">平台下载</a></li>
+
+
+
+          <li><a href="/#news">最新资讯</a></li>
+
+
+
+        </ul></nav>
+
+
+
+      <nav class="footer-col" aria-label="支持">
+
+
+
+        <h3>支持</h3><ul>
+
+
+
+          <li><a href="/#faq">常见问题</a></li>
+
+
+
+          <li><a href="mailto:cs@js7.io">官方支持</a></li>
+
+
+
+          <li><a href="/#flow">查看使用教程</a></li>
+
+
+
+          <li><a href="platform-support.html">平台支持</a></li>
+
+
+
+          <li><a href="install.html">安装与连接</a></li>
+
+
+
+          <li><a href="faq.html">常见问题汇总</a></li>
+
+          <li><a href="about.html">关于本站</a></li>
+
+
+
+        </ul></nav>
+
+
+
+      <nav class="footer-col" aria-label="条款">
+
+
+
+        <h3>条款</h3><ul>
+
+
+
+          <li><a href="privacy.html">隐私政策</a></li>
+
+
+
+          <li><a href="terms.html">服务条款</a></li>
+
+
+
+        </ul></nav>
+
+
+
+    </div>
+
+
+
+  </div>
+
+
+
+  <div class="copyright">
+
+
+
+    <span>© 2026 QuickQ. All rights reserved.</span>
+
+
+
+    <span>本页内容仅为产品说明，不构成任何效果承诺。</span>
+
+    <span>最后更新：2026-11-20 · 编辑：QuickQ 使用笔记编辑团队 · 纠错邮箱 <a href="mailto:cs@js7.io">cs@js7.io</a></span>
+
+
+
+  </div>
+
+
+
+</div><div class="site-badges" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;padding:18px 0 6px">
+
+
+
+  <a href="https://startupfa.me/s/quickq?utm_source=quickq-check.com.cn" target="_blank" rel="noopener"><img src="https://startupfa.me/badges/featured-badge-small.webp" alt="QuickQ - Featured on Startup Fame" width="224" height="36" loading="lazy"></a>
+
+
+
+  <a href="https://twelve.tools" target="_blank" rel="noopener" style="font-size:14px">Featured on Twelve Tools</a>
+
+
+
+  <a href="https://fazier.com/" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=neutral" alt="Launched on Fazier" height="36" loading="lazy"></a>
+
+
+
+  <a href="https://launchtory.com/projects/quickq-check-com-cn" target="_blank" rel="noopener" style="font-size:14px">Featured on Launchtory</a>
+
+
+
+  <a href="https://findly.tools/quickq?utm_source=quickq" target="_blank" rel="noopener noreferrer"><img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="175" height="55" loading="lazy"></a>
+
+
+
+</div>
+
+
+
+</footer>
+
+
+
+<!-- FOOTER:END -->
+
+
+
+</body>
+
+
+
+</html>
+
+
+

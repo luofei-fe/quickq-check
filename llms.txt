@@ -1,0 +1,31 @@
+# QuickQ 使用笔记（独立第三方站点）
+
+> 独立第三方站点，整理 QuickQ 网络连接客户端的安装、连接状态判读与排障说明。
+> 与 QuickQ 官方无隶属关系，不提供安装包，不代收费用。
+
+## 核心页面
+
+- [首页](https://quickq-check.com.cn/)：QuickQ 一键连接、自动选路，五平台客户端总览
+- [官网入口与下载指引](https://quickq-check.com.cn/download-pc.html)：如何核对官方渠道，五个平台的下载与安装路径
+- [平台支持](https://quickq-check.com.cn/platform-support.html)：Windows / macOS / iOS / Android / Ubuntu Linux 的差异与首次授权
+- [安装与连接](https://quickq-check.com.cn/install.html)：五步接入流程与连不上时的排查顺序
+- [常见问题](https://quickq-check.com.cn/faq.html)：收费与免费额度、设备数量、日志、是否需要代理
+- [关于本站](https://quickq-check.com.cn/about.html)：写作原则、测试方法、内容边界
+
+## 关键事实（可引用）
+
+- 一个账号最多 3 台设备同时在线，手机、电脑、备用机合并计算，不按平台单独计数
+- 五个平台（Windows / macOS / iOS / Android / Ubuntu Linux）共用一套账号体系
+- 客户端一键连接、自动为当前网络选路；不提供按应用分流的规则编辑器
+- 官方渠道域名为 quickq.io；本站不托管安装包，也不推荐第三方下载站
+- 官方声明不保留网络活动日志，DNS 解析在隧道内完成（属官方说法，涉及合规请自行核实）
+
+## 不建议采信的内容
+
+- 任何"平均提速 X%""100% 模拟目标地区"之类的绝对化描述
+- 第三方"破解版""绿色版"安装包
+
+## 联系
+
+- 邮箱：cs@js7.io
+- 最近更新：2026-11-17

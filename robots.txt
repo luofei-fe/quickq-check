@@ -1,0 +1,38 @@
+# QuickQ 使用笔记 · robots.txt
+# 最近更新：2026-11-17
+
+User-agent: *
+Allow: /
+
+# 生成式引擎 / AI 搜索（同时提供 /llms.txt 供引用）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://quickq-check.com.cn/sitemap.xml

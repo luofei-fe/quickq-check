@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>QuickQ客户端下载：五平台安装步骤 + 连不上排查清单</title>
+
+  <meta name="description" content="QuickQ 怎么下载、怎么装、连不上怎么查？Windows、macOS、iOS、Android、Ubuntu 五平台入口与安装步骤，首次授权、线路切换、单账号 3 台设备额度的排查顺序，一次讲清。">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+
+
+<link rel="canonical" href="https://quickq-check.com.cn/">
+<meta name="msvalidate.01" content="5EC9993EDF385548EF5FE26A67225D00">
+
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QuickQ 使用与排障指南">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="QuickQ客户端下载：五平台安装步骤 + 连不上排查清单">
+  <meta property="og:description" content="QuickQ 怎么下载、怎么装、连不上怎么查？Windows、macOS、iOS、Android、Ubuntu 五平台入口与安装步骤，首次授权、线路切换、单账号 3 台设备额度的排查顺序，一次讲清。">
+  <meta property="og:url" content="https://quickq-check.com.cn/">
+  <meta property="og:image" content="https://quickq-check.com.cn/og-cover.webp">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="QuickQ客户端下载：五平台安装步骤 + 连不上排查清单">
+  <meta name="twitter:description" content="QuickQ 怎么下载、怎么装、连不上怎么查？Windows、macOS、iOS、Android、Ubuntu 五平台入口与安装步骤，首次授权、线路切换、单账号 3 台设备额度的排查顺序，一次讲清。">
+  <meta name="twitter:image" content="https://quickq-check.com.cn/og-cover.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://quickq-check.com.cn/#organization", "name": "QuickQ 使用与排障指南（独立第三方站点）", "url": "https://quickq-check.com.cn/", "email": "cs@js7.io", "description": "独立第三方站点，整理 QuickQ 客户端的五平台安装、连接状态判读与排障说明。与 QuickQ 官方无隶属关系。"}, {"@type": "WebSite", "@id": "https://quickq-check.com.cn/#website", "url": "https://quickq-check.com.cn/", "name": "QuickQ 使用与排障指南", "inLanguage": "zh-CN", "publisher": {"@id": "https://quickq-check.com.cn/#organization"}}, {"@type": "WebPage", "@id": "https://quickq-check.com.cn/#webpage", "url": "https://quickq-check.com.cn/", "name": "QuickQ客户端下载：五平台安装步骤 + 连不上排查清单", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://quickq-check.com.cn/#website"}, "dateModified": "2026-11-20", "description": "QuickQ 怎么下载、怎么装、连不上怎么查？Windows、macOS、iOS、Android、Ubuntu 五平台入口与安装步骤，首次授权、线路切换、单账号 3 台设备额度的排查顺序，一次讲清。"}, {"@type": "SoftwareApplication", "@id": "https://quickq-check.com.cn/#software", "name": "QuickQ", "alternateName": "QuickQ VPN 客户端", "applicationCategory": "NetworkingApplication", "operatingSystem": "Windows, macOS, iOS, Android, Ubuntu Linux", "description": "一键连接、自动为当前网络选择线路的网络连接客户端，一个账号最多 3 台设备同时在线。", "featureList": ["一键连接，自动选路", "覆盖 Windows/macOS/iOS/Android/Ubuntu Linux", "单账号最多 3 台设备同时在线", "状态行显示当前线路与延迟"]}, {"@type": "FAQPage", "@id": "https://quickq-check.com.cn/#faqpage", "mainEntity": [{"@type": "Question", "name": "QuickQ 收费吗？有免费额度吗？", "acceptedAnswer": {"@type": "Answer", "text": "客户端可以免费下载使用，并提供有限的免费额度；完整速度与线路选择属于付费套餐，价格以官方页面为准。"}}, {"@type": "Question", "name": "一个账号能同时登几台设备？", "acceptedAnswer": {"@type": "Answer", "text": "最多 3 台设备同时在线，手机、电脑、备用机合起来算，不按平台单独计算。"}}, {"@type": "Question", "name": "QuickQ 支持哪些平台？", "acceptedAnswer": {"@type": "Answer", "text": "Windows、macOS、iOS、Android 与 Ubuntu Linux，共五个原生客户端。"}}, {"@type": "Question", "name": "需要自己配置代理地址吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。客户端一键连接并自动选择线路，没有代理地址输入框，也没有按应用分流的规则编辑器。"}}, {"@type": "Question", "name": "QuickQ 连接不上怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "先确认首次授权是否给过，再看状态行停在哪一步，然后换线路，最后核对设备额度。"}}]}]}</script>
+</head>
+
+<body>
+
+<!-- HEADER:START -->
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header"><div class="wrap bar">
+
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>QuickQ</a>
+
+  <nav class="nav" aria-label="主导航">
+
+    <a href="/" aria-current="page">首页</a>
+
+    <a href="/#flow">工作流</a>
+
+    <a href="/#modules">功能</a>
+
+    <a href="/#platforms">下载</a>
+
+    <a href="/#faq">常见问题</a>
+
+    <a href="/#news">资讯</a>
+
+  </nav>
+
+  <div class="header-actions">
+
+    <button class="en" type="button" aria-label="切换到英文版">EN</button>
+
+    <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+  </div>
+
+  <details class="menu"><summary aria-label="打开菜单">菜单</summary><div class="menu-panel">
+
+    <a href="/" aria-current="page">首页</a>
+
+    <a href="/#flow">工作流</a>
+
+    <a href="/#modules">功能</a>
+
+    <a href="/#platforms">下载</a>
+
+    <a href="/#faq">常见问题</a>
+
+    <a href="/#news">资讯</a>
+
+    <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+  </div></details>
+
+</div></header>
+
+<!-- HEADER:END -->
+
+
+
+<main id="main">
+
+  <section class="hero">
+
+    <div class="wrap split">
+
+      <div>
+
+        <p class="eyebrow">GET STARTED</p>
+
+        <h1>QuickQ 一键连接，自动选路</h1>
+
+        <p class="lede">QuickQ 是一键连接、自动为当前网络匹配线路的网络连接工具。本文整理 QuickQ下载、五平台安装与连接排障的完整流程。</p>
+
+        <div class="actions">
+
+          <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+          <a class="btn btn-ghost" href="/#flow">查看使用教程</a>
+
+        </div>
+
+      </div>
+
+      <figure class="media" style="padding:0;overflow:hidden;aspect-ratio:840/477;position:relative"><picture><source srcset="/client-ui-static.webp" media="(prefers-reduced-motion: reduce)"><img src="/client-ui.webp" alt="QuickQ 客户端一键连接界面示意（动态）：电源键为连接按钮，连接后状态行显示线路与延迟" width="700" height="398" loading="eager" fetchpriority="high" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;border-radius:var(--r-l)"></picture><figcaption style="position:absolute;left:-9999px">QuickQ 客户端界面动态示意图</figcaption></figure>
+
+    </div>
+
+    <div class="wrap">
+
+      <div class="metrics">
+
+        <div class="metric"><b>3 台</b><span>单账号同时在线设备</span></div>
+
+        <div class="metric"><b>5 个</b><span>覆盖的客户端平台</span></div>
+
+        <div class="metric"><b>7×18 小时</b><span>官方在线客服时长</span></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section-tight">
+
+    <div class="wrap">
+
+      <h2>QuickQ 客户端有哪几个？先对号入座</h2>
+
+      <p>QuickQ 客户端不是浏览器插件，也不是网页版：它是需要安装到系统里的客户端，五个平台各一个安装包，账号通用、设备额度共用（最多 3 台同时在线）。</p>
+
+      <div class="metrics" style="margin-top:1.2rem">
+
+        <div class="metric"><b>Windows</b><span>.exe 桌面客户端</span></div>
+
+        <div class="metric"><b>macOS</b><span>.dmg / .pkg</span></div>
+
+        <div class="metric"><b>iOS</b><span>App Store 获取</span></div>
+
+        <div class="metric"><b>Android</b><span>Google Play / APK</span></div>
+
+        <div class="metric"><b>Ubuntu</b><span>桌面客户端</span></div>
+
+      </div>
+
+      <p class="muted" style="margin-top:1rem">要现在装：见 <a href="quickq-download.html">QuickQ下载</a>；装完连不上：见 <a href="install.html">安装与连接</a>；不确定官方渠道：见 <a href="download-pc.html">官网入口与下载指引</a>。</p>
+
+    </div>
+
+  </section>
+
+  <section class="section-tight">
+
+    <div class="wrap">
+
+      <ul class="pills">
+
+        <li class="pill">跨境办公</li>
+
+        <li class="pill">留学访问</li>
+
+        <li class="pill">内容浏览</li>
+
+        <li class="pill">多设备用户</li>
+
+        <li class="pill">轻量需求</li>
+
+        <li class="pill">隐私关注</li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section" id="flow">
+
+    <div class="wrap">
+
+      <p class="eyebrow">WALK THROUGH</p>
+
+      <h2>四步完成接入</h2>
+
+      <p class="lede">先下载，再登录，然后连接，最后断开。</p>
+
+      <ol class="timeline">
+
+        <li><h3>下载安装</h3><p>从官方渠道获取对应平台安装包，按向导完成安装。</p></li>
+
+        <li><h3>登录账号</h3><p>打开客户端，使用已注册账号登录。</p></li>
+
+        <li><h3>发起连接</h3><p>点击连接按钮，客户端自动匹配线路并建立连接。</p></li>
+
+        <li><h3>切换或断开</h3><p>需要更换线路时手动选择，使用完毕后断开连接。</p></li>
+
+      </ol>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section" id="modules">
+
+    <div class="wrap">
+
+      <p class="eyebrow">EXPLORE MODULES</p>
+
+      <h2>功能模块一览</h2>
+
+      <div class="matrix">
+
+        <article class="matrix-item">
+
+          <h3>一键连接</h3>
+
+          <p>打开客户端即可发起连接，无需手动配置</p>
+
+          <ul><li>自动匹配线路</li><li>单按钮操作</li><li>状态可见</li></ul>
+
+        </article>
+
+        <article class="matrix-item">
+
+          <h3>多协议适配</h3>
+
+          <p>根据网络环境自动选择合适的传输方式</p>
+
+          <ul><li>自动选择协议</li><li>适配不同网络</li><li>无需用户干预</li></ul>
+
+        </article>
+
+        <article class="matrix-item">
+
+          <h3>多平台客户端</h3>
+
+          <p>覆盖常用桌面与移动系统，各端功能一致</p>
+
+          <ul><li>Windows/macOS</li><li>iOS/Android</li><li>Ubuntu Linux</li></ul>
+
+        </article>
+
+        <article class="matrix-item">
+
+          <h3>无日志架构</h3>
+
+          <p>官方声明不记录用户网络活动日志</p>
+
+          <ul><li>不记录浏览内容</li><li>不记录DNS查询</li><li>传输加密</li></ul>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section" id="platforms">
+
+    <div class="wrap">
+
+      <p class="eyebrow">SCALE UP</p>
+
+      <h2>QuickQ支持哪些平台下载？</h2>
+
+      <p class="lede">先确认系统版本，再通过对应平台的 QuickQ客户端下载 入口获取安装包；本站不托管安装包。</p>
+
+      <div class="platforms">
+
+        <article class="platform">
+
+          <h3>Windows</h3>
+
+          <dl><dt>版本</dt><dd>v4.0</dd><dt>大小</dt><dd>48 MB</dd><dt>要求</dt><dd>Windows 10 64-bit 及以上</dd></dl>
+
+          <a class="btn btn-primary btn-block" href="https://quickq.io/" target="_blank" rel="nofollow noopener noreferrer">下载客户端</a>
+
+          <p class="small">将打开外部页面，请核对来源</p>
+
+        </article>
+
+        <article class="platform">
+
+          <h3>macOS</h3>
+
+          <dl><dt>版本</dt><dd>v4.0</dd><dt>大小</dt><dd>52 MB</dd><dt>要求</dt><dd>macOS 12 及以上，兼容 Apple Silicon 与 Intel</dd></dl>
+
+          <a class="btn btn-primary btn-block" href="https://quickq.io/" target="_blank" rel="nofollow noopener noreferrer">下载客户端</a>
+
+          <p class="small">将打开外部页面，请核对来源</p>
+
+        </article>
+
+        <article class="platform">
+
+          <h3>iOS</h3>
+
+          <dl><dt>版本</dt><dd>以 App Store 为准</dd><dt>大小</dt><dd>约 186 MB</dd><dt>要求</dt><dd>iOS 13.0 及以上</dd></dl>
+
+          <a class="btn btn-primary btn-block" href="https://quickq.io/" target="_blank" rel="nofollow noopener noreferrer">下载客户端</a>
+
+          <p class="small">将打开外部页面，请核对来源</p>
+
+        </article>
+
+        <article class="platform">
+
+          <h3>Android</h3>
+
+          <dl><dt>版本</dt><dd>1449</dd><dt>大小</dt><dd>158.2 MB</dd><dt>要求</dt><dd>Android 7.0 及以上</dd></dl>
+
+          <a class="btn btn-primary btn-block" href="https://quickq.io/" target="_blank" rel="nofollow noopener noreferrer">下载客户端</a>
+
+          <p class="small">将打开外部页面，请核对来源</p>
+
+        </article>
+
+        <article class="platform">
+
+          <h3>Ubuntu Linux</h3>
+
+          <dl><dt>版本</dt><dd>以官网为准</dd><dt>大小</dt><dd>以官网为准</dd><dt>要求</dt><dd>Ubuntu，具体版本见官网</dd></dl>
+
+          <a class="btn btn-primary btn-block" href="https://quickq.io/" target="_blank" rel="nofollow noopener noreferrer">下载客户端</a>
+
+          <p class="small">将打开外部页面，请核对来源</p>
+
+        </article>
+
+      </div>
+
+      <p class="small">版本号与安装包大小在不同页面存在差异，以实际下载页为准。</p>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section">
+
+    <div class="wrap">
+
+      <p class="eyebrow">KEEP IT SIMPLE</p>
+
+      <h2>核心优势</h2>
+
+      <div class="grid-3">
+
+        <article class="card"><h3>一键发起</h3><p>打开客户端点击连接即可，不需要手动填写代理参数。</p></article>
+
+        <article class="card"><h3>自动选路</h3><p>客户端根据当前网络状况匹配线路，减少手动挑选。</p></article>
+
+        <article class="card"><h3>覆盖常用系统</h3><p>提供 Windows、macOS、iOS、Android、Ubuntu Linux 客户端。</p></article>
+
+        <article class="card"><h3>状态可见</h3><p>连接状态在客户端界面直接显示，便于判断。</p></article>
+
+        <article class="card"><h3>无日志声明</h3><p>官方声明不记录网络活动日志，具体以隐私政策为准。</p></article>
+
+        <article class="card"><h3>规则可查</h3><p>隐私政策与服务条款独立成页，可随时查阅。</p></article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section" id="faq">
+
+    <div class="wrap">
+
+      <h2>常见问题</h2>
+
+      <div class="faq">
+
+        <details open>
+
+          <summary>QuickQ下载从哪里获取？</summary>
+
+          <p>QuickQ官网下载入口为 quickq.io：Windows 与 macOS 从官网获取安装包，iOS 通过 App Store，Android 通过 Google Play 或官网 APK。进行 QuickQ客户端下载 前请核对域名与文件大小，不要用来路不明的第三方安装包。</p>
+
+        </details>
+
+        <details>
+
+          <summary>支持哪些系统？</summary>
+
+          <p>官方列出 Windows、macOS、iOS、Android、Ubuntu Linux。具体最低版本以各平台实际下载页或应用商店展示为准。</p>
+
+        </details>
+
+        <details>
+
+          <summary>需要手动配置吗？</summary>
+
+          <p>通常不需要。安装登录后点击连接，客户端会自动匹配线路；v4.0 起也支持手动选线（专业版及以上）。</p>
+
+        </details>
+
+        <details>
+
+          <summary>连接不上怎么办？</summary>
+
+          <p>先尝试切换线路或协议，再检查本地网络；仍无法连接时，通过官方支持邮箱 cs@js7.io 提交问题。</p>
+
+        </details>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="section" id="news">
+
+    <div class="wrap">
+
+      <h2>最新资讯</h2>
+
+      <ul class="news">
+
+        <li class="news-item">
+
+          <p class="date">2026-09-20</p>
+
+          <h3>QuickQ v4.0 更新：智能调度重构</h3>
+
+          <p>重写线路选择算法，新增手动选线与实时延迟显示。</p>
+
+        </li>
+
+        <li class="news-item">
+
+          <p class="date">2026-09-30</p>
+
+          <h3>QuickQ 支持路由器吗？</h3>
+
+          <p>说明客户端通常不能直接安装在多数家用路由器上，需兼容配置或固件。</p>
+
+        </li>
+
+        <li class="news-item">
+
+          <p class="date">2026-09-29</p>
+
+          <h3>QuickQ 怎么设置自动连接？</h3>
+
+          <p>在客户端设置中开启“自动连接/启动时连接”，并指定默认节点。</p>
+
+        </li>
+
+        <li class="news-item">
+
+          <p class="date">2026-09-30</p>
+
+          <h3>QuickQ 能用于远程办公吗？</h3>
+
+          <p>支持在兼容设备上连接节点访问公司内网并加密互联网流量。</p>
+
+        </li>
+
+        <li class="news-item">
+
+          <p class="date">2026-09-27</p>
+
+          <h3>QuickQ 换设备要重新登录吗？</h3>
+
+          <p>更换设备通常需在新设备重新登录，是否强制下线旧会话取决于账号策略。</p>
+
+        </li>
+
+        <li class="news-item">
+
+          <p class="date">2026-09-27</p>
+
+          <h3>QuickQ 支持哪些支付方式？</h3>
+
+          <p>包括应用内购买、信用卡/借记卡、PayPal，部分地区可见支付宝与微信支付。</p>
+
+        </li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+
+
+    <section class="section">
+    <div class="wrap">
+      <h2>QuickQ 是什么</h2>
+      <p>QuickQ 是一款网络连接客户端：点一次连接，客户端自己探测当前网络、挑一条线路，并记住这次选择。你不必先看懂线路列表，也不用自己填代理地址。它同时提供 Windows、macOS、iOS、Android 与 Ubuntu Linux 五个平台的客户端，界面保持一致；一个账号最多 3 台设备同时在线。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>适合谁，不适合谁</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>适合</h3>
+          <ul>
+            <li>只想一键连上，不想研究线路和协议的人</li>
+            <li>电脑和手机一起用，希望一个账号搞定的用户</li>
+            <li>偶尔需要换网络环境办公、查资料、跑演示的人</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>不适合</h3>
+          <ul>
+            <li>需要按应用分流的人——客户端不提供规则编辑器</li>
+            <li>需要固定出口 IP 或可审计日志的团队场景</li>
+            <li>期望“换了就一定更快”的用户：速度取决于线路和本地网络</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>三个常见场景</h2>
+      <div class="grid-3">
+        <article class="card"><h3>跨境办公</h3><p>白天在办公室连、晚上回家再连一次，客户端会按当前网络重新选路；常用线路会被记住，第二次连接通常更快。</p></article>
+        <article class="card"><h3>留学与出差</h3><p>手机和笔记本用同一个账号，最多 3 台设备同时在线，不用为每台设备单独买套餐。</p></article>
+        <article class="card"><h3>临时查资料</h3><p>用完即断，不需要清理配置——客户端不写入系统代理设置，断开后网络恢复原状。</p></article>
+        <article class="matrix-item">
+          <h3><a href="quickq-download.html">QuickQ下载</a></h3>
+          <p>五平台安装包怎么选、怎么验、装不上怎么办</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>怎么开始：三步</h2>
+      <ol class="timeline">
+        <li><h3>下载对应平台的客户端</h3><p>Windows 与 macOS 用桌面版，手机用 iOS / Android 版，Linux 用 Ubuntu 版。</p></li>
+        <li><h3>登录同一个账号</h3><p>五个平台共用一套账号体系，换设备不用重新注册。</p></li>
+        <li><h3>点连接，然后看一眼状态行</h3><p>状态行会显示当前线路与延迟；连不上时先看这里，再按“安装与连接”里的排查清单逐条对照。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>关于本站</h2>
+      <p>本站是独立第三方站点，与 QuickQ 官方没有隶属关系，也不提供安装包或代收费用。我们只做一件事：把这类“一键连接”客户端的使用细节写清楚——状态怎么看、连不上先查什么、设备数怎么算。写作原则与测试方法见<a href="about.html">关于本站</a>。本页由 QuickQ 使用笔记编辑团队维护，最近一次核对时间为 2026-11-17；发现事实错误请邮件 cs@js7.io，我们会更正并在页面标注更新日期。</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+
+    <div class="wrap">
+
+      <h2>准备好就开始</h2>
+
+      <p class="lede">先选择平台下载客户端，再按支持入口提交问题。</p>
+
+      <div class="actions">
+
+        <a class="btn btn-primary" href="/#platforms">获取客户端</a>
+
+        <a class="btn btn-ghost" href="/#flow">查看使用教程</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+
+<!-- FOOTER:START -->
+
+<footer class="site-footer"><div class="wrap">
+
+  <div class="footer-grid">
+
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true"></span><p class="small">QuickQ 提供一键连接与自动选路的网络连接客户端，覆盖常用桌面与移动平台。</p></div>
+
+    <div class="footer-cols">
+
+      <nav class="footer-col" aria-label="产品">
+
+        <h3>产品</h3><ul>
+
+          <li><a href="/#flow">工作流</a></li>
+
+          <li><a href="/#modules">功能模块</a></li>
+
+          <li><a href="/#platforms">平台下载</a></li>
+
+          <li><a href="/#news">最新资讯</a></li>
+
+        </ul></nav>
+
+      <nav class="footer-col" aria-label="支持">
+
+        <h3>支持</h3><ul>
+
+          <li><a href="/#faq">常见问题</a></li>
+
+          <li><a href="mailto:cs@js7.io">官方支持</a></li>
+
+          <li><a href="/#flow">查看使用教程</a></li>
+
+          <li><a href="platform-support.html">平台支持</a></li>
+
+          <li><a href="install.html">安装与连接</a></li>
+          <li><a href="download-pc.html">电脑版下载与安装</a></li>
+          <li><a href="what-is-quickq.html">QuickQ 是什么</a></li>
+          <li><a href="is-quickq-free.html">QuickQ 收费吗</a></li>
+          <li><a href="quickq-download.html">QuickQ 下载</a></li>
+
+          <li><a href="faq.html">常见问题汇总</a></li>
+          <li><a href="about.html">关于本站</a></li>
+
+        </ul></nav>
+
+      <nav class="footer-col" aria-label="条款">
+
+        <h3>条款</h3><ul>
+
+          <li><a href="privacy.html">隐私政策</a></li>
+
+          <li><a href="terms.html">服务条款</a></li>
+
+        </ul></nav>
+
+    </div>
+
+  </div>
+
+  <div class="copyright">
+
+    <span>© 2026 QuickQ. All rights reserved.</span>
+
+    <span>本页内容仅为产品说明，不构成任何效果承诺。</span>
+
+    <span>最后更新：2026-11-17 · 编辑：QuickQ 使用笔记编辑团队 · 纠错邮箱 <a href="mailto:cs@js7.io">cs@js7.io</a></span>
+
+  </div>
+
+</div><div class="site-badges" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;padding:18px 0 6px">
+
+  <a href="https://startupfa.me/s/quickq?utm_source=quickq-check.com.cn" target="_blank" rel="noopener"><img src="https://startupfa.me/badges/featured-badge-small.webp" alt="QuickQ - Featured on Startup Fame" width="224" height="36" loading="lazy"></a>
+
+  <a href="https://twelve.tools" target="_blank" rel="noopener" style="font-size:14px">Featured on Twelve Tools</a>
+
+  <a href="https://fazier.com/" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=neutral" alt="Launched on Fazier" height="36" loading="lazy"></a>
+
+  <a href="https://launchtory.com/projects/quickq-check-com-cn" target="_blank" rel="noopener" style="font-size:14px">Featured on Launchtory</a>
+
+  <a href="https://findly.tools/quickq?utm_source=quickq" target="_blank" rel="noopener noreferrer"><img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="175" height="55" loading="lazy"></a>
+
+</div>
+
+</footer>
+
+<!-- FOOTER:END -->
+
+</body>
+
+</html>
+

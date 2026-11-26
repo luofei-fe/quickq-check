@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>QuickQ 怎么安装与连接：五步接入流程、首次授权与连不上时的排查顺序（Windows/macOS/iOS/Android）</title>
+
+  <meta name="description" content="QuickQ 怎么安装、怎么连接？本文给出五步接入流程（下载、首次授权、登录、点连接、看状态行），以及连不上时的排查顺序：先授权、再换线路、最后核对设备额度。">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+
+
+<link rel="canonical" href="https://quickq-check.com.cn/install.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://quickq-check.com.cn/install.html#webpage", "url": "https://quickq-check.com.cn/install.html", "name": "QuickQ 怎么安装与连接：五步接入流程、首次授权与连不上时的排查顺序（Windows/macOS/iOS/Android）", "description": "QuickQ 怎么安装、怎么连接？本文给出五步接入流程（下载、首次授权、登录、点连接、看状态行），以及连不上时的排查顺序：先授权、再换线路、最后核对设备额度。", "inLanguage": "zh-CN", "dateModified": "2026-11-20"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://quickq-check.com.cn/"}, {"@type": "ListItem", "position": 2, "name": "安装与连接", "item": "https://quickq-check.com.cn/install.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "QuickQ 安装后一直停在“连接中”怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "先确认首次授权是否给过：macOS 需要允许网络扩展，iOS 需要允许添加 VPN 配置，Android 需要授予 VPN 权限。授权被拒绝时客户端不会报错，只会一直卡住。"}}, {"@type": "Question", "name": "连上了但网页打不开是什么原因？", "acceptedAnswer": {"@type": "Answer", "text": "先看状态行的延迟：延迟过高说明线路不合适，换一条线路；延迟正常却打不开，检查本机 DNS 或浏览器代理设置是否被其他工具改过。"}}, {"@type": "Question", "name": "提示设备数已满怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "一个账号最多 3 台设备同时在线，手机、电脑、备用机合并计算。先在旧设备断开，再连接新设备。"}}]}]}</script>
+</head>
+
+<body>
+
+<!-- HEADER:START -->
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header"><div class="wrap bar">
+
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>QuickQ</a>
+
+  <nav class="nav" aria-label="主导航">
+
+    <a href="index.html" aria-current="page">首页</a>
+
+    <a href="index.html#flow">工作流</a>
+
+    <a href="index.html#modules">功能</a>
+
+    <a href="index.html#platforms">下载</a>
+
+    <a href="index.html#faq">常见问题</a>
+
+    <a href="index.html#news">资讯</a>
+
+  </nav>
+
+  <div class="header-actions">
+
+    <button class="en" type="button" aria-label="切换到英文版">EN</button>
+
+    <a class="btn btn-primary" href="index.html#platforms">获取客户端</a>
+
+  </div>
+
+  <details class="menu"><summary aria-label="打开菜单">菜单</summary><div class="menu-panel">
+
+    <a href="index.html" aria-current="page">首页</a>
+
+    <a href="index.html#flow">工作流</a>
+
+    <a href="index.html#modules">功能</a>
+
+    <a href="index.html#platforms">下载</a>
+
+    <a href="index.html#faq">常见问题</a>
+
+    <a href="index.html#news">资讯</a>
+
+    <a class="btn btn-primary" href="index.html#platforms">获取客户端</a>
+
+  </div></details>
+
+</div></header>
+
+<!-- HEADER:END -->
+
+
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">SETUP</p>
+      <h1>QuickQ 怎么安装和连接</h1>
+      <p class="lede">从下载到连上，一共五步；连不上时，按下面的排查顺序看，多数问题在前两步就能定位。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>五步完成安装与连接</h2>
+      <ol class="timeline">
+        <li><h3>完成 QuickQ客户端下载</h3><p>按平台选择：Windows / macOS 用桌面版，手机用 iOS / Android 版，Linux 用 Ubuntu 版。QuickQ官网下载 入口在官方渠道，不要用来路不明的第三方安装包。</p></li>
+        <li><h3>安装并首次授权</h3><p>macOS 需要允许网络扩展，iOS 需要允许 VPN 配置，Android 需要授予 VPN 权限。这一步拒绝过就会一直连不上。</p></li>
+        <li><h3>登录账号</h3><p>五个平台共用一套账号。已有账号直接登录，不要重复注册，否则设备额度会分散。</p></li>
+        <li><h3>点连接</h3><p>客户端会自动探测当前网络并选一条线路，不需要手动填服务器地址或端口。</p></li>
+        <li><h3>看状态行确认</h3><p>连上后状态行显示当前线路与延迟。没有这行信息就说明还没真正连上。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>连接不上：按这个顺序排查</h2>
+      <div class="faq">
+        <details open>
+          <summary>一直停在“连接中”</summary>
+          <p>先换一条线路再试；仍然卡住，检查是否有安全软件拦截虚拟网卡，或系统代理被其他工具占用。</p>
+        </details>
+        <details>
+          <summary>连上了但打不开网页</summary>
+          <p>看延迟：延迟过高说明线路不合适，换一条；延迟正常但仍打不开，检查本机 DNS 或浏览器代理设置是否被改过。</p>
+        </details>
+        <details>
+          <summary>提示设备数已满</summary>
+          <p>一个账号最多 3 台设备同时在线。先在旧设备上断开，再连新设备；断开即时释放额度。</p>
+        </details>
+        <details>
+          <summary>手机锁屏后就断了</summary>
+          <p>系统省电策略把客户端挂起了。把客户端加入电池优化白名单，或在使用时保持前台。</p>
+        </details>
+        <details>
+          <summary>换了网络环境又要重新连</summary>
+          <p>这是正常行为：客户端按当前网络重新选路。常用线路会被记住，第二次通常更快。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>不建议的做法</h2>
+      <p>不要为了“更快”同时开两个客户端或叠加其他代理工具，配置会互相覆盖，表现是时断时续。也不要用来源不明的破解版，既拿不到更新，也可能带后门。</p>
+      <p>平台与版本的差异见<a href="platform-support.html">平台支持</a>；费用与额度的疑问见<a href="faq.html">常见问题</a>。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>相关阅读</h2>
+      <div class="matrix">
+        <article class="matrix-item">
+          <h3><a href="platform-support.html">平台支持</a></h3>
+          <p>五端差异、首次授权与最容易卡住的地方</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="faq.html">常见问题</a></h3>
+          <p>收费、设备数、日志、是否需要代理</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="download-pc.html">官网入口与下载指引</a></h3>
+          <p>如何核对官方渠道 + 五平台参数速查表</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="about.html">关于本站</a></h3>
+          <p>写作原则、测试方法、内容边界</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="what-is-quickq.html">QuickQ 是什么</a></h3>
+          <p>一句话定义 + 和传统 VPN 的四个区别</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="is-quickq-free.html">QuickQ 收费吗</a></h3>
+          <p>免费额度、设备数与要不要付费的判断清单</p>
+        </article>
+        <article class="matrix-item">
+          <h3><a href="quickq-download.html">QuickQ下载</a></h3>
+          <p>五平台安装包怎么选、怎么验、装不上怎么办</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+<!-- FOOTER:START -->
+
+<footer class="site-footer"><div class="wrap">
+
+  <div class="footer-grid">
+
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true"></span><p class="small">QuickQ 提供一键连接与自动选路的网络连接客户端，覆盖常用桌面与移动平台。</p></div>
+
+    <div class="footer-cols">
+
+      <nav class="footer-col" aria-label="产品">
+
+        <h3>产品</h3><ul>
+
+          <li><a href="index.html#flow">工作流</a></li>
+
+          <li><a href="index.html#modules">功能模块</a></li>
+
+          <li><a href="index.html#platforms">平台下载</a></li>
+
+          <li><a href="index.html#news">最新资讯</a></li>
+
+        </ul></nav>
+
+      <nav class="footer-col" aria-label="支持">
+
+        <h3>支持</h3><ul>
+
+          <li><a href="index.html#faq">常见问题</a></li>
+
+          <li><a href="mailto:cs@js7.io">官方支持</a></li>
+
+          <li><a href="index.html#flow">查看使用教程</a></li>
+
+          <li><a href="platform-support.html">平台支持</a></li>
+
+          <li><a href="install.html">安装与连接</a></li>
+          <li><a href="download-pc.html">电脑版下载与安装</a></li>
+
+          <li><a href="faq.html">常见问题汇总</a></li>
+
+        </ul></nav>
+
+      <nav class="footer-col" aria-label="条款">
+
+        <h3>条款</h3><ul>
+
+          <li><a href="privacy.html">隐私政策</a></li>
+
+          <li><a href="terms.html">服务条款</a></li>
+
+        </ul></nav>
+
+    </div>
+
+  </div>
+
+  <div class="copyright">
+
+    <span>© 2026 QuickQ. All rights reserved.</span>
+
+    <span>本页内容仅为产品说明，不构成任何效果承诺。</span>
+
+    <span>最后更新：2026-11-17 · 编辑：QuickQ 使用笔记编辑团队 · 纠错邮箱 <a href="mailto:cs@js7.io">cs@js7.io</a></span>
+
+  </div>
+
+</div><div class="site-badges" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;padding:18px 0 6px">
+
+  <a href="https://startupfa.me/s/quickq?utm_source=quickq-check.com.cn" target="_blank" rel="noopener"><img src="https://startupfa.me/badges/featured-badge-small.webp" alt="QuickQ - Featured on Startup Fame" width="224" height="36" loading="lazy"></a>
+
+  <a href="https://twelve.tools" target="_blank" rel="noopener" style="font-size:14px">Featured on Twelve Tools</a>
+
+  <a href="https://fazier.com/" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=neutral" alt="Launched on Fazier" height="36" loading="lazy"></a>
+
+  <a href="https://launchtory.com/projects/quickq-check-com-cn" target="_blank" rel="noopener" style="font-size:14px">Featured on Launchtory</a>
+
+  <a href="https://findly.tools/quickq?utm_source=quickq" target="_blank" rel="noopener noreferrer"><img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="175" height="55" loading="lazy"></a>
+
+</div>
+
+</footer>
+
+<!-- FOOTER:END -->
+
+</body>
+
+</html>
+
